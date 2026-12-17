@@ -20,6 +20,7 @@ MonoBehaviour:
   goalPrefab: {fileID: 4808676435208310991, guid: 01a273b20d99a9e47a2f3811a6e275ea, type: 3}
   gatePrefab: {fileID: 7677031606364126376, guid: c89edc34cefcfef47865759fa9f9b32a, type: 3}
   barrierPrefab: {fileID: 538709850565625351, guid: edae89a2554acb940a1a2885921ba99d, type: 3}
+  swingFlapPrefab: {fileID: 3124176466221317738, guid: 6bcea74ce8c01724d81a536ec72b6d48, type: 3}
   conveyorBeltPrefab: {fileID: 3017853490229241096, guid: 0cf325026f599384c8296866a4b6bcfa, type: 3}
   pillarPrefab: {fileID: 1787815124256400881, guid: 9a67a53c01a762e4bb302507128860a2, type: 3}
   lightPrefab: {fileID: 2513487792905083326, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}

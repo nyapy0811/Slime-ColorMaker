@@ -15,7 +15,7 @@ namespace SlimeColorMaker
         static readonly (string name, CubeGridEditing.Brush[] brushes)[] BrushGroups =
         {
             ("지형", new[] { CubeGridEditing.Brush.Block, CubeGridEditing.Brush.Stair }),
-            ("기물", new[] { CubeGridEditing.Brush.Checkpoint, CubeGridEditing.Brush.ColorSource, CubeGridEditing.Brush.Goal, CubeGridEditing.Brush.Gate, CubeGridEditing.Brush.Barrier }),
+            ("기물", new[] { CubeGridEditing.Brush.Checkpoint, CubeGridEditing.Brush.ColorSource, CubeGridEditing.Brush.Goal, CubeGridEditing.Brush.Gate, CubeGridEditing.Brush.Barrier, CubeGridEditing.Brush.SwingFlap }),
             ("이동", new[] { CubeGridEditing.Brush.ConveyorBelt }),
             ("장식", new[] { CubeGridEditing.Brush.Pillar, CubeGridEditing.Brush.Light, CubeGridEditing.Brush.Crate, CubeGridEditing.Brush.Railing, CubeGridEditing.Brush.Panel }),
             ("칠하기", new[] { CubeGridEditing.Brush.Coating }),
@@ -100,6 +100,7 @@ namespace SlimeColorMaker
                 "지우개: 클릭 = Ctrl+클릭, Shift+드래그 = Shift+Ctrl+드래그\n" +
                 "상자: 가리킨 면 앞 반 칸에 놓기   Ctrl+클릭: 가리킨 상자 하나 지우기\n" +
                 "난간: 블록 윗면(카메라 쪽 옆면)   계기판: 블록 옆면을 클릭\n" +
+                "스윙 플랩: 카메라 쪽 옆면, 카메라에서 멀어지는 쪽으로만 지나감(화살표)\n" +
                 "방향은 씬 카메라가 보는 쪽 기준",
                 MessageType.None);
 
@@ -137,7 +138,7 @@ namespace SlimeColorMaker
         static void DrawSettings(CubeGridEditing.Brush brush)
         {
             bool hasValue = CubeGridEditing.ValueField(brush) != null;
-            bool turns = brush is CubeGridEditing.Brush.Stair or CubeGridEditing.Brush.Railing || CubeGridEditing.IsConveyor(brush)
+            bool turns = brush is CubeGridEditing.Brush.Stair or CubeGridEditing.Brush.Railing or CubeGridEditing.Brush.SwingFlap || CubeGridEditing.IsConveyor(brush)
                 || (brush == CubeGridEditing.Brush.Barrier && CubeGridEditing.SelectedBarrierSide == CubeGridEditing.BarrierSide.Side);
             bool other = brush is CubeGridEditing.Brush.Gate or CubeGridEditing.Brush.Barrier or CubeGridEditing.Brush.Pillar or CubeGridEditing.Brush.Light or CubeGridEditing.Brush.Coating or CubeGridEditing.Brush.TestModel;
             if (!hasValue && !turns && !other) return;

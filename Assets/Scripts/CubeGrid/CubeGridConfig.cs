@@ -29,6 +29,9 @@ namespace SlimeColorMaker
         [Tooltip("방벽(레이저 벽 역할, 칸의 한 면을 덮는 반투명 판, 면은 CellFaceMount로 고름)")]
         public GameObject barrierPrefab;
 
+        [Tooltip("스윙 플랩(문 계열·일방통행, SwingFlap). 칸 남쪽 면 기준 모델, 루트 = 칸 바닥 가운데. 놓을 때 카메라 쪽 옆면으로 돌리고, 칸 바깥 → 안으로만 지나간다.")]
+        public GameObject swingFlapPrefab;
+
         [Tooltip("컨베이어 벨트(이동 계열, 블록 자리에 깔림, 모델 기준 −z로 흐름). 한 프리팹이 직진·우회전·좌회전 무늬를 모두 갖고, 놓을 때 모양을 정한다.")]
         public GameObject conveyorBeltPrefab;
 

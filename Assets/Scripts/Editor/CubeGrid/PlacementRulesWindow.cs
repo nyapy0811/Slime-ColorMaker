@@ -14,7 +14,7 @@ namespace SlimeColorMaker
         static readonly (string group, CubeGridEditing.Brush[] brushes)[] Groups =
         {
             ("지형", new[] { CubeGridEditing.Brush.Block, CubeGridEditing.Brush.Stair }),
-            ("기물", new[] { CubeGridEditing.Brush.Checkpoint, CubeGridEditing.Brush.ColorSource, CubeGridEditing.Brush.Goal, CubeGridEditing.Brush.Gate, CubeGridEditing.Brush.Barrier }),
+            ("기물", new[] { CubeGridEditing.Brush.Checkpoint, CubeGridEditing.Brush.ColorSource, CubeGridEditing.Brush.Goal, CubeGridEditing.Brush.Gate, CubeGridEditing.Brush.Barrier, CubeGridEditing.Brush.SwingFlap }),
             ("이동", new[] { CubeGridEditing.Brush.ConveyorBelt }),
             ("장식", new[] { CubeGridEditing.Brush.Pillar, CubeGridEditing.Brush.Light, CubeGridEditing.Brush.Crate, CubeGridEditing.Brush.Railing, CubeGridEditing.Brush.Panel }),
         };

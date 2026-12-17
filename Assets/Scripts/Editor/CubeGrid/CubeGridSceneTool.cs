@@ -309,14 +309,16 @@ namespace SlimeColorMaker
                 foreach (float side in new[] { -0.4f, 0f, 0.4f })
                     Handles.DrawLine(center + rotation * new Vector3(side, -0.5f, -0.5f), center + rotation * new Vector3(side, 0.5f, 0.5f));
             }
-            // 조명·난간·계기판 붓이면 놓일 모양을 감싼 상자로 그린다. 놓을 수 없으면(한 칸 한 종류, 설치 규칙) 빨강.
+            // 조명·난간·계기판·스윙 플랩 붓이면 놓일 모양을 감싼 상자로 그린다. 놓을 수 없으면(한 칸 한 종류, 설치 규칙) 빨강.
+            // 스윙 플랩은 지나가는 쪽(칸 바깥 → 안)을 화살표로 보인다.
             var shaped = CubeGridEditing.SelectedBrush;
-            if (!dragging && !remove && cells.Count == 1 && (shaped is CubeGridEditing.Brush.Light or CubeGridEditing.Brush.Railing or CubeGridEditing.Brush.Panel) && CubeGridEditing.FindConfig() is { } config)
+            if (!dragging && !remove && cells.Count == 1 && (shaped is CubeGridEditing.Brush.Light or CubeGridEditing.Brush.Railing or CubeGridEditing.Brush.Panel or CubeGridEditing.Brush.SwingFlap) && CubeGridEditing.FindConfig() is { } config)
             {
                 int turn = CubeGridEditing.StairTurn(CameraForward());
                 var voxels = CubeGridEditing.Voxels(grid, config);
                 var pixels = shaped == CubeGridEditing.Brush.Light ? voxels.LightPixels(CubeGridEditing.LightAxis)
                     : shaped == CubeGridEditing.Brush.Railing ? voxels.SidePiecePixels(config.railingPrefab, CubeGridEditing.RailingSide(turn))
+                    : shaped == CubeGridEditing.Brush.SwingFlap ? voxels.SidePiecePixels(config.swingFlapPrefab, CubeGridEditing.RailingSide(turn), true)
                     : panelSide >= 0 ? voxels.SidePiecePixels(config.panelPrefab, panelSide) : null;
                 if (pixels is { Count: > 0 })
                 {
@@ -329,6 +331,16 @@ namespace SlimeColorMaker
                     var corner = CubeGridRules.CellBottom(cells[0]) - new Vector3(0.5f, 0f, 0.5f);
                     Handles.color = CubeGridEditing.CanPlace(grid, cells[0], turn, panelSide) ? PlaceColor : RemoveColor;
                     Handles.DrawWireCube(corner + (min + max + Vector3.one) / 2f / CubeGridRules.CellPixels, (max - min + Vector3.one) / CubeGridRules.CellPixels);
+                    if (shaped == CubeGridEditing.Brush.SwingFlap)
+                    {
+                        Vector3 outward = CubeGridRules.SideStep(CubeGridEditing.RailingSide(turn));
+                        var face = CubeGridRules.CellCenter(cells[0]) + outward * 0.5f;
+                        Vector3 from = face + outward * 0.4f, to = face - outward * 0.4f;
+                        var across = Vector3.Cross(outward, Vector3.up) * 0.12f;
+                        Handles.DrawLine(from, to);
+                        Handles.DrawLine(to, to + outward * 0.15f + across);
+                        Handles.DrawLine(to, to + outward * 0.15f - across);
+                    }
                 }
             }
             // 방벽 붓이면 판이 놓일 면에 사각형을 그린다.

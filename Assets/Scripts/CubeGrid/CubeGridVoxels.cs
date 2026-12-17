@@ -48,9 +48,12 @@ namespace SlimeColorMaker
         public List<Vector3Int> LightPixels(CellAxis axis) =>
             Pixels("light" + axis, config.lightPrefab, CubeGridRules.LightRotation(axis), Vector3.zero);
 
-        /// <summary>옆면 장식(난간·계기판, 남쪽 면 기준 모델)을 <paramref name="side"/> 면에 놓았을 때 칸 기준 픽셀.</summary>
-        public List<Vector3Int> SidePiecePixels(GameObject prefab, int side) =>
-            prefab == null ? new List<Vector3Int>() : Pixels($"side{prefab.name}_{CubeGridRules.Turn(side)}", prefab, CubeGridRules.SideRotation(side), Vector3.zero);
+        /// <summary>
+        /// 옆면에 붙는 것(난간·계기판·스윙 플랩, 남쪽 면 기준 모델)을 <paramref name="side"/> 면에 놓았을 때 칸 기준 픽셀.
+        /// 프리팹 루트는 칸 가운데(장식), <paramref name="rootAtBottom"/>이면 칸 바닥 가운데(기물).
+        /// </summary>
+        public List<Vector3Int> SidePiecePixels(GameObject prefab, int side, bool rootAtBottom = false) =>
+            prefab == null ? new List<Vector3Int>() : Pixels($"side{prefab.name}_{CubeGridRules.Turn(side)}", prefab, CubeGridRules.SideRotation(side), rootAtBottom ? Vector3.down * 0.5f : Vector3.zero);
 
         /// <summary>
         /// 격자 전체 픽셀 좌표(칸 (0,0,0)의 바닥 모서리가 0, 1픽셀 = 1/16)로 광선이 처음 지나는 지형·상자 픽셀과 들어간 면.

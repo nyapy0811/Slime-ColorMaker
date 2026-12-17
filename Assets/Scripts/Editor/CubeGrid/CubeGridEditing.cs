@@ -17,14 +17,14 @@ namespace SlimeColorMaker
     /// </summary>
     public static class CubeGridEditing
     {
-        public enum Brush { Block, Stair, Checkpoint, ColorSource, Goal, Gate, Barrier, ConveyorBelt, Pillar, Coating, TestModel, Eraser, Light, Crate, Railing, Panel }
+        public enum Brush { Block, Stair, Checkpoint, ColorSource, Goal, Gate, Barrier, ConveyorBelt, Pillar, Coating, TestModel, Eraser, Light, Crate, Railing, Panel, SwingFlap }
 
         /// <summary>방벽을 놓을 면: 옆(카메라 쪽 옆면, 돌리기로 90°씩), 위(칸 윗면), 아래(칸 바닥면).</summary>
         public enum BarrierSide { Side, Up, Down }
 
         public static readonly string[] BarrierSideNames = { "옆", "위", "아래" };
 
-        public static readonly string[] BrushNames = { "블록", "계단", "체크포인트", "색 원천", "목적지", "게이트", "방벽", "컨베이어", "기둥", "코팅", "시험 모델", "지우개", "조명", "상자", "난간", "계기판" };
+        public static readonly string[] BrushNames = { "블록", "계단", "체크포인트", "색 원천", "목적지", "게이트", "방벽", "컨베이어", "기둥", "코팅", "시험 모델", "지우개", "조명", "상자", "난간", "계기판", "스윙 플랩" };
 
         const string TestModelsFolder = "TestModels";
 
@@ -313,7 +313,7 @@ namespace SlimeColorMaker
         public static void Place(CubeGrid grid, Vector3Int cell, int stairTurn, int panelSide = -1) =>
             PlaceAll(grid, new[] { cell }, "칸에 놓기", stairTurn: stairTurn, panelSide: panelSide);
 
-        /// <summary>난간이 붙을 옆면(방벽 옆면처럼 카메라 쪽, 돌리기로 90°씩): 0 = 북, 1 = 동, 2 = 남, 3 = 서.</summary>
+        /// <summary>난간·스윙 플랩이 붙을 옆면(방벽 옆면처럼 카메라 쪽, 돌리기로 90°씩): 0 = 북, 1 = 동, 2 = 남, 3 = 서.</summary>
         public static int RailingSide(int turn) => CubeGridRules.Turn(turn + 2);
 
         /// <summary>
@@ -466,9 +466,12 @@ namespace SlimeColorMaker
             return Supported(grid, config, objects, prefab, prefab, cell, PlaceRotation(brush, turn));
         }
 
-        // 놓을 때의 회전: 컨베이어는 turn 방향으로 들어간다. 모델(직선·꺾임)은 −z로 나가므로 나가는 방향에서 반 바퀴 더 돌린다. 나머지 기물은 돌리지 않는다.
+        // 놓을 때의 회전: 컨베이어는 turn 방향으로 들어간다. 모델(직선·꺾임)은 −z로 나가므로 나가는 방향에서 반 바퀴 더 돌린다.
+        // 스윙 플랩은 난간처럼 카메라 쪽 옆면으로 돌린다(지나가는 쪽 = 카메라에서 멀어지는 쪽). 나머지 기물은 돌리지 않는다.
         static Quaternion PlaceRotation(Brush brush, int turn) =>
-            IsConveyor(brush) ? CubeGridRules.StairRotation(ConveyorExitTurn(turn) + 2) : Quaternion.identity;
+            IsConveyor(brush) ? CubeGridRules.StairRotation(ConveyorExitTurn(turn) + 2)
+            : brush == Brush.SwingFlap ? CubeGridRules.SideRotation(RailingSide(turn))
+            : Quaternion.identity;
 
         // 기둥의 놓인 회전: 그 모양 모델의 회전(세움 남북·동서, 눕힘 남북·동서).
         static Quaternion PillarRotation(CubeGridConfig config, PillarPose pose) =>
@@ -577,7 +580,7 @@ namespace SlimeColorMaker
         // 기물은 종류별 묶음 오브젝트 아래에 둔다(시험 맵의 구성과 같음).
         static Transform FolderFor(UnityEngine.SceneManagement.Scene scene, Brush brush)
         {
-            string name = brush switch { Brush.Checkpoint => "Checkpoints", Brush.ColorSource => "ColorSources", Brush.Goal => "Activators", Brush.Gate or Brush.Barrier => "Gates", Brush.ConveyorBelt => "Movers", Brush.TestModel => TestModelsFolder, _ => null };
+            string name = brush switch { Brush.Checkpoint => "Checkpoints", Brush.ColorSource => "ColorSources", Brush.Goal => "Activators", Brush.Gate or Brush.Barrier or Brush.SwingFlap => "Gates", Brush.ConveyorBelt => "Movers", Brush.TestModel => TestModelsFolder, _ => null };
             if (name == null) return null;
             var existing = scene.GetRootGameObjects().FirstOrDefault(root => root.name == name);
             if (existing != null) return existing.transform;
@@ -598,6 +601,7 @@ namespace SlimeColorMaker
             Brush.Goal => config.goalPrefab,
             Brush.Gate => config.gatePrefab,
             Brush.Barrier => config.barrierPrefab,
+            Brush.SwingFlap => config.swingFlapPrefab,
             Brush.ConveyorBelt => config.conveyorBeltPrefab,
             Brush.Pillar => config.pillarPrefab,
             Brush.Light => config.lightPrefab,
