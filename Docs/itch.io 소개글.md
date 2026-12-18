@@ -7,7 +7,7 @@ itch.io 프로젝트 페이지에 붙여 넣을 글과 설정값이다. `[ ]` �
 | 칸 | 값 |
 |---|---|
 | Title | Slime~ColorMaker~ |
-| Short description (tagline) | 색을 모으고 더하고 빼서 므엥킹과 같은 색을 만드는 3인칭 색 퍼즐 |
+| Short description (tagline) | 색을 모으고 더하고 빼서 슬라임킹과 같은 색을 만드는 3인칭 색 퍼즐 |
 | Kind of project | Downloadable |
 | Classification | Games |
 | Release status | Released |
@@ -24,9 +24,9 @@ itch.io 프로젝트 페이지에 붙여 넣을 글과 설정값이다. `[ ]` �
 
 **Slime~ColorMaker~**
 
-공장에 사는 작은 슬라임 **므엥**. 공장 깊은 곳의 **므엥킹**에게 똑같은 색을 만들어 보여 주는 것이 목표입니다.
+공장에 사는 작은 슬라임. 공장 깊은 곳의 **슬라임킹**에게 똑같은 색을 만들어 보여 주는 것이 목표입니다.
 
-므엥은 몸에 색 하나를 담고 다닙니다. 공장 곳곳의 색 원천에 닿으면 그 색이 몸에 **더해지고**, 레이저 벽을 지날 때마다 그만큼 **빠집니다**. 문과 므엥킹은 색이 **정확히 같을 때만** 받아 줍니다. 어느 색을 언제 모으고 어느 길로 갈지 정하며 공장을 지나가 보세요.
+슬라임은 몸에 색 하나를 담고 다닙니다. 공장 곳곳의 색 원천에 닿으면 그 색이 몸에 **더해지고**, 레이저 벽을 지날 때마다 그만큼 **빠집니다**. 문과 슬라임킹은 색이 **정확히 같을 때만** 받아 줍니다. 어느 색을 언제 모으고 어느 길로 갈지 정하며 공장을 지나가 보세요.
 
 **놀이 방법**
 - 색은 빨강·초록·파랑 세 값(각 0~15)의 숫자로 이루어져 있습니다. 가까이 가면 기물 위에 숫자가 보입니다.
@@ -75,7 +75,7 @@ Windows 10/11 64비트, DirectX 11 이상을 지원하는 그래픽 카드
 
 **Slime~ColorMaker~**
 
-A third-person color puzzle. You play as **Meueng**, a little slime living in a factory, and your goal is to show the **Meueng King** the exact same color.
+A third-person color puzzle. You play as a little slime living in a factory, and your goal is to show the **Slime King** the exact same color.
 
 Touch color sources to **add** their color to your body, pass through laser walls that **subtract** from it, and open doors only with a **perfect match**. Pick which colors to collect and which path to take across 5 factory maps.
 
