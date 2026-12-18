@@ -17,6 +17,8 @@ namespace SlimeColorMaker
     {
         BoxCollider blocker;
         BoxCollider trigger;
+
+        public override ValueOperation Operation => ValueOperation.Subtract;
         CellFaceMount mount;
         BarrierGroup group;
         bool canPass;

@@ -28,6 +28,9 @@ namespace SlimeColorMaker
 
         void OnValidate() => Paint();
 
+        /// <summary>문·목적지는 같아야 함, 레이저 벽은 뺌.</summary>
+        public virtual ValueOperation Operation => ValueOperation.Match;
+
         public virtual bool TryGetDisplayValue(out ColorValue value)
         {
             value = requiredColor;

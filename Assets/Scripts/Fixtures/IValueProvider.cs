@@ -8,5 +8,8 @@ namespace SlimeColorMaker
     {
         /// <summary>지금 보일 값이 있으면 true와 그 값.</summary>
         bool TryGetDisplayValue(out ColorValue value);
+
+        /// <summary>이 기물이 지금 색에 하는 일(값 앞의 기호).</summary>
+        ValueOperation Operation { get; }
     }
 }

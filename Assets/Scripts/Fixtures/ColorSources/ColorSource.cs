@@ -31,6 +31,8 @@ namespace SlimeColorMaker
         public ColorValue Value => value;
         public bool CanInteract => !absorbed;
 
+        public ValueOperation Operation => ValueOperation.Add;
+
         public bool TryGetDisplayValue(out ColorValue shown)
         {
             shown = value;

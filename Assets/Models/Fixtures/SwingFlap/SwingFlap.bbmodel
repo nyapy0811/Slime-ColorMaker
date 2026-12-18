@@ -103,7 +103,7 @@
         }
       },
       "type": "cube",
-      "uuid": "ca188b39-7beb-4bb9-904f-3b37ce8dfea1"
+      "uuid": "d798d853-f377-407e-a7a7-18057d9ef26a"
     },
     {
       "name": "cube",
@@ -187,7 +187,7 @@
         }
       },
       "type": "cube",
-      "uuid": "c4da0388-0645-4de2-8b94-78fab0594674"
+      "uuid": "1a20c88d-4221-42a5-8d34-1240214c6f44"
     },
     {
       "name": "cube",
@@ -271,7 +271,7 @@
         }
       },
       "type": "cube",
-      "uuid": "34198b28-a197-428d-af13-5215287bb3ac"
+      "uuid": "972e2e45-1671-44e9-80a4-15514dc86287"
     },
     {
       "name": "cube",
@@ -355,7 +355,7 @@
         }
       },
       "type": "cube",
-      "uuid": "e7ae9abd-c7a2-49bc-a7f0-9f7ea00a5cf2"
+      "uuid": "9bfb4e1f-a1ba-4b87-ae2c-c3c89fbc2fd8"
     }
   ],
   "groups": [
@@ -392,14 +392,14 @@
     }
   ],
   "outliner": [
-    "ca188b39-7beb-4bb9-904f-3b37ce8dfea1",
-    "c4da0388-0645-4de2-8b94-78fab0594674",
-    "34198b28-a197-428d-af13-5215287bb3ac",
+    "d798d853-f377-407e-a7a7-18057d9ef26a",
+    "1a20c88d-4221-42a5-8d34-1240214c6f44",
+    "972e2e45-1671-44e9-80a4-15514dc86287",
     {
       "uuid": "91f88702-ab62-4978-a88b-aaf8655a5010",
       "isOpen": true,
       "children": [
-        "e7ae9abd-c7a2-49bc-a7f0-9f7ea00a5cf2"
+        "9bfb4e1f-a1ba-4b87-ae2c-c3c89fbc2fd8"
       ]
     }
   ],
@@ -435,7 +435,7 @@
       "internal": true,
       "saved": false,
       "uuid": "592f67f6-2ab3-48ab-8407-c359b0abb552",
-      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAAAZ0lEQVR42u3XwQnAIBREwd+pbdiBvdhk0kFU1ETCDOxRkIcXI6V0PS3n/Mla9+pdtIwEqLUObeZcvEUAAQQQQAABBBBAgI4ApZShzZwTQIADA7y5YwLE3636d+/etpd0/BMFAACA5W6M6KKFxBxC1QAAAABJRU5ErkJggg=="
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAAAs0lEQVR42u2X7QmAIBCGHcxJ/OMabuAuruYQRYJQUnpS2qnvAy9kcOA9nH0IrfWWizHml5T2RY0oUSPAOVeVN3WiF28ESCkvoQqg1LEXEDfvvQ+5ayZXl5PAXkDa/JOEp7qShCEEpM2fJeQEUOuGmIC7IwABKxyB5R+CeA2u+iFkra1KrFNKhcT7pfWUAqjNH9fTCahpnrWAnmEjQMzOV//drdNsktiPKAAAAAAAAAAA8Dk7IqVQfaXMnj0AAAAASUVORK5CYII="
     }
   ]
 }

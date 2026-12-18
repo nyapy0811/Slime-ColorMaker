@@ -103,14 +103,14 @@ namespace SlimeColorMaker
                 if (provider is LaserWall wall && wall.Group.Members.Length > 1)
                 {
                     foreach (var member in wall.Group.Members) seen.Add(member);
-                    found.Add(new NearbyValue(wall.Group.Boxes, value));
+                    found.Add(new NearbyValue(wall.Group.Boxes, value, provider.Operation));
                     continue;
                 }
                 var bounds = hit.bounds;
                 ((Component)provider).GetComponentsInChildren(parts);
                 foreach (var part in parts)
                     if (part.enabled) bounds.Encapsulate(part.bounds);
-                found.Add(new NearbyValue(bounds, value));
+                found.Add(new NearbyValue(bounds, value, provider.Operation));
             }
         }
 
@@ -122,7 +122,7 @@ namespace SlimeColorMaker
             {
                 bool match = false;
                 foreach (var y in b)
-                    if (y.Box == x.Box && y.Value == x.Value) { match = true; break; }
+                    if (y.Box == x.Box && y.Value == x.Value && y.Operation == x.Operation) { match = true; break; }
                 if (!match) return false;
             }
             return true;

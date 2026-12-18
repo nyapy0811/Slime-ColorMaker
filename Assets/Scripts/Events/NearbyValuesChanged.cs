@@ -5,7 +5,7 @@ using UnityEngine;
 namespace SlimeColorMaker
 {
     /// <summary>
-    /// 상호작용 거리 안에서 값이 보이는 기물 하나(또는 이어진 방벽 묶음 하나): 경계 상자와 값.
+    /// 상호작용 거리 안에서 값이 보이는 기물 하나(또는 이어진 방벽 묶음 하나): 경계 상자, 값, 연산(기호).
     /// 묶음이면 판마다의 상자(<see cref="Parts"/>)도 갖고, 값 상자는 판들 위에서 캐릭터와 가장 가까운 점에 띄운다.
     /// </summary>
     public readonly struct NearbyValue
@@ -18,19 +18,24 @@ namespace SlimeColorMaker
 
         public readonly ColorValue Value;
 
-        public NearbyValue(Bounds box, ColorValue value)
+        /// <summary>기물이 지금 색에 하는 일(값 앞의 기호).</summary>
+        public readonly ValueOperation Operation;
+
+        public NearbyValue(Bounds box, ColorValue value, ValueOperation operation)
         {
             Box = box;
             Parts = null;
             Value = value;
+            Operation = operation;
         }
 
-        public NearbyValue(IReadOnlyList<Bounds> parts, ColorValue value)
+        public NearbyValue(IReadOnlyList<Bounds> parts, ColorValue value, ValueOperation operation)
         {
             Box = parts[0];
             foreach (var part in parts) Box.Encapsulate(part);
             Parts = parts;
             Value = value;
+            Operation = operation;
         }
 
         /// <summary>
