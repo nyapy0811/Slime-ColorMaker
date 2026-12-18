@@ -16,25 +16,25 @@ MonoBehaviour:
   - mapId: map_01
     sceneName: Map01
     displayName: "\uC785\uACE0\uC7A5"
-    thumbnail: {fileID: 0}
+    thumbnail: {fileID: 21300000, guid: d07a0a3a8206c3240b97a965b52aa087, type: 3}
     version: 1
   - mapId: map_02
     sceneName: Map02
     displayName: "\uD3EC\uC7A5 \uB77C\uC778"
-    thumbnail: {fileID: 0}
+    thumbnail: {fileID: 21300000, guid: 7c3d2d5e0486d2f409e1532a907a9ec8, type: 3}
     version: 1
   - mapId: map_03
     sceneName: Map03
     displayName: "\uB0C9\uAC01\uC2E4"
-    thumbnail: {fileID: 0}
+    thumbnail: {fileID: 21300000, guid: 6f08c478ad9cf4347ad80646d19915f7, type: 3}
     version: 1
   - mapId: map_04
     sceneName: Map04
     displayName: "\uC870\uC0C9 \uACF5\uC815"
-    thumbnail: {fileID: 0}
+    thumbnail: {fileID: 21300000, guid: 3b604e54d5212ce4b9012a13946d702a, type: 3}
     version: 1
   - mapId: map_05
     sceneName: Map05
     displayName: "\uBC30\uD569\uD0D1"
-    thumbnail: {fileID: 0}
+    thumbnail: {fileID: 21300000, guid: 8cdb2c9e5cc07df4fb37a8da2591bce4, type: 3}
     version: 1

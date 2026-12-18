@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 689dc9024510a1c49905fe86cf40e57d, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 9d08944413dbae94c90ac4239396de7b, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -4441,13 +4441,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 241812290}
   m_SourcePrefab: {fileID: 100100000, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
 --- !u!4 &241812288 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1959399052681496092, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
   m_PrefabInstance: {fileID: 241812287}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &241812289 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+  m_PrefabInstance: {fileID: 241812287}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &241812290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 241812289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &242582336
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10469,13 +10506,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 577684751}
   m_SourcePrefab: {fileID: 100100000, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
 --- !u!4 &577684749 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4721027655333371366, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
   m_PrefabInstance: {fileID: 577684748}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &577684750 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+  m_PrefabInstance: {fileID: 577684748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &577684751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577684750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &581118379
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15613,13 +15687,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 917596861}
   m_SourcePrefab: {fileID: 100100000, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
 --- !u!4 &917596859 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4721027655333371366, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
   m_PrefabInstance: {fileID: 917596858}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &917596860 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+  m_PrefabInstance: {fileID: 917596858}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &917596861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917596860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &919113398
 GameObject:
   m_ObjectHideFlags: 0
@@ -16298,13 +16409,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 980439087}
   m_SourcePrefab: {fileID: 100100000, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
 --- !u!4 &980439085 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1959399052681496092, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
   m_PrefabInstance: {fileID: 980439084}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &980439086 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+  m_PrefabInstance: {fileID: 980439084}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &980439087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 980439086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &981709479
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18803,7 +18951,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.ProbeVolumePerSceneData
-  serializedBakingSet: {fileID: 0}
+  serializedBakingSet: {fileID: 11400000, guid: 2d45338ceefe17e4f8c146bc373b5b3c, type: 2}
   sceneGUID: 35736405ccb2b2948ac58acae6e1533d
   obsoleteAsset: {fileID: 0}
   obsoleteCellSharedDataAsset: {fileID: 0}
@@ -23689,6 +23837,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1453152164}
   - component: {fileID: 1453152163}
+  - component: {fileID: 1453152165}
   m_Layer: 0
   m_Name: "Sun (\uB9F5 \uD658\uACBD)"
   m_TagString: Untagged
@@ -23776,6 +23925,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1453152165
+MonoBehaviour:
+  m_ObjectHideFlags: 9
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1453152162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1462674180
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26288,15 +26466,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 805506420169518545, guid: 01fd7f6173e908c4388d53bbea37fa7b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 805506420169518545, guid: 01fd7f6173e908c4388d53bbea37fa7b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 805506420169518545, guid: 01fd7f6173e908c4388d53bbea37fa7b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.5
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 3359824686104386515, guid: 01fd7f6173e908c4388d53bbea37fa7b, type: 3}
       propertyPath: m_Name
@@ -31187,13 +31365,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1890871888}
   m_SourcePrefab: {fileID: 100100000, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
 --- !u!4 &1890871886 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1959399052681496092, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
   m_PrefabInstance: {fileID: 1890871885}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1890871887 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+  m_PrefabInstance: {fileID: 1890871885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1890871888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890871887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1896131217
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32848,13 +33063,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1986700277}
   m_SourcePrefab: {fileID: 100100000, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
 --- !u!4 &1986700275 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4721027655333371366, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
   m_PrefabInstance: {fileID: 1986700274}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1986700276 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7303791288384727107, guid: c4cc677e9fb91a4418ebf75c8a251533, type: 3}
+  m_PrefabInstance: {fileID: 1986700274}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1986700277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986700276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1987965336
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34745,13 +34997,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2110276280}
   m_SourcePrefab: {fileID: 100100000, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
 --- !u!4 &2110276278 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1959399052681496092, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
   m_PrefabInstance: {fileID: 2110276277}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2110276279 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+  m_PrefabInstance: {fileID: 2110276277}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2110276280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2110276279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &2111956742
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34941,13 +35230,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2122318947}
   m_SourcePrefab: {fileID: 100100000, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
 --- !u!4 &2122318945 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1959399052681496092, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
   m_PrefabInstance: {fileID: 2122318944}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2122318946 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4292078357326103195, guid: 95fde862473d85c4495d7c8df691c910, type: 3}
+  m_PrefabInstance: {fileID: 2122318944}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2122318947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2122318946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &2122805059
 PrefabInstance:
   m_ObjectHideFlags: 0

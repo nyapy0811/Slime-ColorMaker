@@ -25,6 +25,7 @@ namespace SlimeColorMaker
             Init(() => _ = SceneLoader.Instance);
             Init(() => _ = InputManager.Instance);
             Init(() => _ = UIManager.Instance); // UI 씬을 additive로 얹는다.
+            Init(GameSettings.ApplyScreen); // 저장된 해상도·전체 화면
         }
 
         // 부팅 씬의 다른 오브젝트(GameAudio 등)가 Awake를 마친 뒤에 넘어간다.

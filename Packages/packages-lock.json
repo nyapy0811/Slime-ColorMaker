@@ -16,12 +16,6 @@
       },
       "hash": "c50c781fb4a478e22a9f7432c910eb39a01ce05a"
     },
-    "com.tripolygon.umodeler-x": {
-      "version": "file:../UModelerXPackages/com.tripolygon.umodeler-x-1.2.2+f1.tgz",
-      "depth": 0,
-      "source": "local-tarball",
-      "dependencies": {}
-    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 1,
