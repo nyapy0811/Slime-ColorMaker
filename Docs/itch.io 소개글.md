@@ -1,4 +1,4 @@
-# itch.io 소개글 (1.0.0)
+# itch.io 소개글 (beta-0.1.0)
 
 itch.io 프로젝트 페이지에 붙여 넣을 글과 설정값이다. `[ ]` 칸은 직접 채운다.
 
@@ -12,7 +12,7 @@ itch.io 프로젝트 페이지에 붙여 넣을 글과 설정값이다. `[ ]` �
 | Classification | Games |
 | Release status | Released |
 | Pricing | No payments 또는 Donate(원하는 만큼 내기, 최소 0) |
-| Uploads | `Builds/Slime-ColorMaker_1.0.0_Windows.zip`, 플랫폼 Windows 체크 |
+| Uploads | `Builds/Slime-ColorMaker_beta-0.1.0_Windows.zip`, 플랫폼 Windows 체크 |
 | Genre | Puzzle |
 | Tags | puzzle, 3d, third-person, colors, slime, cute, voxel, singleplayer, korean |
 | Languages | Korean |
