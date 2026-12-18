@@ -31,6 +31,7 @@ namespace SlimeColorMaker
 
         static bool batch; // 모든 맵 굽기(빌드 전 포함) 중: 저장할 때 굽기를 하지 않는다.
         static readonly Dictionary<string, string> baking = new(); // 굽는 중인 맵 씬 경로 → 굽기를 시작할 때의 지문
+        static string bakeTarget; // 다음 틱에 구울 맵 씬 경로(그때 활성 씬이 다르면 굽지 않음)
 
         static MapLightBaker()
         {
@@ -55,7 +56,7 @@ namespace SlimeColorMaker
                 return;
             }
             Prepare(scene);
-            StartBake();
+            StartBake(scene);
         }
 
         [MenuItem("Slime~ColorMaker~/모든 맵 조명 굽기 (바뀐 맵만)")]
@@ -121,17 +122,20 @@ namespace SlimeColorMaker
 
         static void OnSceneSaved(Scene scene)
         {
-            if (batch || Application.isPlaying || scene != SceneManager.GetActiveScene() || !MapValidator.IsMapScene(scene)) return;
-            if (!IsStale(scene)) return;
+            if (batch || Application.isPlaying || !MapValidator.IsMapScene(scene)) return;
+            if (FindBakingSet(scene) == null) Prepare(scene); // 처음 저장한 맵: 씬 파일이 생긴 지금 굽기 묶음을 만든다.
+            if (scene != SceneManager.GetActiveScene() || !IsStale(scene)) return;
             if (Lightmapping.isRunning && baking.TryGetValue(scene.path, out var fingerprint) && fingerprint == Fingerprint(scene)) return; // 같은 것을 굽는 중
-            StartBake();
+            StartBake(scene);
         }
 
         // 백그라운드 굽기. 굽는 중이면 멈추고 다음 틱에 처음부터 다시 굽는다(여러 번 불러도 한 번).
         // delayCall이 아니라 update를 쓴다: delayCall은 에디터 창이 뒤에 있으면 돌지 않는다.
-        static void StartBake()
+        // 굽기는 활성 씬을 구우므로, 다음 틱에 활성 씬이 바뀌었으면(씬을 닫거나 바꿈) 굽지 않는다.
+        static void StartBake(Scene scene)
         {
             if (Lightmapping.isRunning) Lightmapping.Cancel();
+            bakeTarget = scene.path;
             EditorApplication.update -= BakeNextTick;
             EditorApplication.update += BakeNextTick;
         }
@@ -139,7 +143,8 @@ namespace SlimeColorMaker
         static void BakeNextTick()
         {
             EditorApplication.update -= BakeNextTick;
-            if (!Application.isPlaying && !Lightmapping.isRunning) Lightmapping.BakeAsync();
+            if (Application.isPlaying || Lightmapping.isRunning || SceneManager.GetActiveScene().path != bakeTarget) return;
+            Lightmapping.BakeAsync();
         }
 
         static void OnBakeStarted()
@@ -170,6 +175,8 @@ namespace SlimeColorMaker
             if (lighting == null) Debug.LogError($"[조명 굽기] 굽기 설정({LightingSettingsPath})이 없다.");
             else if (Lightmapping.GetLightingSettingsForScene(scene) != lighting) Lightmapping.SetLightingSettingsForScene(scene, lighting);
 
+            // 처음 저장하는 맵은 씬 파일(경로·GUID)이 아직 없다: 굽기 묶음은 저장한 뒤(OnSceneSaved) 만든다.
+            if (string.IsNullOrEmpty(scene.path)) return;
             var set = FindBakingSet(scene);
             if (set == null)
             {

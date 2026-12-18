@@ -17,5 +17,5 @@ MonoBehaviour:
   pitch: 0
   fieldOfView: 90
   captureWidth: 4096
-  sourceScene: Assets/Scenes/Maps/TestMap_Motion.unity
-  capturePosition: {x: 7.208379, y: 0.9683031, z: 0.70623374}
+  sourceScene: Assets/Scenes/Maps/Map05.unity
+  capturePosition: {x: -1.5034372, y: 3.1591277, z: 8.158031}
